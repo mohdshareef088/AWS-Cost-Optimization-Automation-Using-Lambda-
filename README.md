@@ -32,6 +32,7 @@ Scheduled EventBridge Rule (cron)
 ----
 ## ⚙️Deployment Steps
 
+- Creating resources **EC2, RDS, EBS,** Snapshot that will be used for the lambda function provisioning with terraform.  
 - Create a Lambda function and upload Python code that
 | Checks EC2, RDS, EBS resources
 | Performs cleanup
