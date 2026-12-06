@@ -218,16 +218,10 @@ Expected output:
 
 # 📧 **SNS Email Setup**
 
-```python
-SNS_TOPIC_ARN = "arn:aws:sns:ap-south-1:140447104913:DailyCostReport"
-```
----
 
 ### 2️⃣ Adding Email Subscription
 
 SNS → Topic → Subscriptions → Create Subscription
-
-<img width="1404" height="626" alt="image" src="https://github.com/user-attachments/assets/991c54ff-ef7d-4b77-a53a-195d263c984e" />
 
 Confirm the email.
 <img width="919" height="506" alt="image" src="https://github.com/user-attachments/assets/152ccbde-0533-48ed-aea9-b6bff3d97eff" />
