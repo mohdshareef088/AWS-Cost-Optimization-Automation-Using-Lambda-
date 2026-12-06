@@ -4,7 +4,7 @@
 
 📌Automated system using Lambda, EventBridge, and SNS. This project runs daily and performs stale resource identification and cleanup tasks, such as stopping and deleting tagged resources 
 
-## 📦 Features
+## 📦 Project Structure
 ```
 ├──Stop idle EC2 instances
 ├──Stop unused RDS instances
@@ -32,19 +32,18 @@ Scheduled EventBridge Rule (cron)
 ----
 ## ⚙️Deployment Steps
 
-```
-Create a Lambda function and upload Python code that
+-Create a Lambda function and upload Python code that
 ├──Checks EC2, RDS, EBS resources
 ├──Performs cleanup
 ├──Sends an SNS report
-Attach an IAM role to access required resources
-Create an EventBridge schedule that triggers the **Lambda function** on a schedule (daily).
-Stops tagged resources with **AutoStop=true**
-Test Lambda manually; it performs cleanup.
-Create an SNS Topic subscribing to the email. Verify the SNS email.
-SNS sends a **daily cost & cleanup report** summarizing the cleanup, and you receive a daily summary in your inbox
-Push to GitHub
-```
+-Attach an IAM role to access required resources
+-Create an EventBridge schedule that triggers the **Lambda function** on a schedule (daily).
+-Stops tagged resources with **AutoStop=true**
+-Test Lambda manually; it performs cleanup.
+-Create an SNS Topic subscribing to the email. Verify the SNS email.
+-SNS sends a **daily cost & cleanup report** summarizing the cleanup, and you receive a daily summary in your inbox
+-Push to GitHub
+
 ----
 # 🌐 **Lambda Function**
 
